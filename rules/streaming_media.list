@@ -1,0 +1,61 @@
+# miaolian-streaming-unlock-notes :: streaming_media.list
+# 适用于 Shadowrocket（Rule Set）与 Quantumult X（filter_remote / filter_local）
+# 使用方式：按业务分组引用本清单，将不同流媒体指向对应地区策略组（如 SG-Media / JP-Anime / US-Stream / HK-Daily）
+
+# --- Netflix ---
+DOMAIN-SUFFIX,netflix.com,StreamingMedia
+DOMAIN-SUFFIX,netflix.net,StreamingMedia
+DOMAIN-SUFFIX,nflxext.com,StreamingMedia
+DOMAIN-SUFFIX,nflximg.com,StreamingMedia
+DOMAIN-SUFFIX,nflximg.net,StreamingMedia
+DOMAIN-SUFFIX,nflxso.net,StreamingMedia
+DOMAIN-SUFFIX,nflxvideo.net,StreamingMedia
+DOMAIN-KEYWORD,netflixdnstest,StreamingMedia
+
+# --- Disney+ ---
+DOMAIN-SUFFIX,disneyplus.com,StreamingMedia
+DOMAIN-SUFFIX,disney-plus.net,StreamingMedia
+DOMAIN-SUFFIX,dssott.com,StreamingMedia
+DOMAIN-SUFFIX,bamgrid.com,StreamingMedia
+DOMAIN-SUFFIX,disneystreaming.com,StreamingMedia
+DOMAIN,cdn.registerdisney.go.com,StreamingMedia
+
+# --- HBO Max / Max ---
+DOMAIN-SUFFIX,max.com,StreamingMedia
+DOMAIN-SUFFIX,hbomax.com,StreamingMedia
+DOMAIN-SUFFIX,hbomaxcdn.com,StreamingMedia
+DOMAIN-SUFFIX,hbo.com,StreamingMedia
+DOMAIN-SUFFIX,warnermediacdn.com,StreamingMedia
+
+# --- YouTube & YouTube Music ---
+DOMAIN-SUFFIX,youtube.com,StreamingMedia
+DOMAIN-SUFFIX,youtu.be,StreamingMedia
+DOMAIN-SUFFIX,ytimg.com,StreamingMedia
+DOMAIN-SUFFIX,googlevideo.com,StreamingMedia
+DOMAIN-SUFFIX,ggpht.com,StreamingMedia
+DOMAIN-KEYWORD,youtube,StreamingMedia
+
+# --- Spotify ---
+DOMAIN-SUFFIX,spotify.com,StreamingMedia
+DOMAIN-SUFFIX,scdn.co,StreamingMedia
+DOMAIN-SUFFIX,spoti.fi,StreamingMedia
+DOMAIN-KEYWORD,spotify,StreamingMedia
+
+# --- Bahamut 动画疯 & Hulu JP（推荐单独指向港/台/日策略组）---
+DOMAIN-SUFFIX,gamer.com.tw,AnimeUnlock
+DOMAIN-SUFFIX,bahamut.com.tw,AnimeUnlock
+DOMAIN-SUFFIX,hinet.net,AnimeUnlock
+DOMAIN-SUFFIX,hulu.jp,AnimeUnlock
+DOMAIN-SUFFIX,happyon.jp,AnimeUnlock
+
+# --- TikTok ---
+DOMAIN-SUFFIX,tiktok.com,ShortVideo
+DOMAIN-SUFFIX,tiktokv.com,ShortVideo
+DOMAIN-SUFFIX,tiktokcdn.com,ShortVideo
+DOMAIN-SUFFIX,musical.ly,ShortVideo
+DOMAIN-KEYWORD,tiktok,ShortVideo
+
+# --- TVBAnywhere ---
+DOMAIN-SUFFIX,tvbanywhere.com,HKMedia
+DOMAIN-SUFFIX,tvb.com,HKMedia
+DOMAIN-SUFFIX,mytvsuper.com,HKMedia
