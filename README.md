@@ -1,6 +1,6 @@
-# miaolian-streaming-unlock-notes
+# 秒连云（Miaolianyun）机场流媒体解锁分流笔记与观影流量预算脚本
 
-围绕 **秒连云（Miaolianyun）** 整理的流媒体解锁分流实务笔记、Shadowrocket / Quantumult X 规则片段集，以及观影流量按月折算脚本。
+围绕 **秒连云（Miaolianyun）** 机场整理的流媒体解锁分流实务笔记、Shadowrocket / Quantumult X 规则片段集，以及观影流量按月折算脚本。
 
 把流媒体看顺、看稳，核心不是无脑切全局，而是把「能解锁该平台的地区节点」与「不走代理的本地流量」拆开。秒连云全线采用 AnyTLS 专线架构，覆盖香港、新加坡、日本、美国、台湾五个常用片库区，全档位标称限速 160 Mbps，月付 8 元起步，同时提供年付活动档与不限时流量包。
 
